@@ -1,0 +1,106 @@
+The company provides free lunch on Fridays.
+Employees may work remotely up to 2 days per week.
+Health insurance includes medical, dental, and vision coverage.
+Employees receive 15 days of paid vacation annually.
+Performance reviews are conducted every 6 months.
+Employees are eligible for annual performance bonuses.
+Paid parental leave is available for all full-time employees.
+The company reimburses approved certification courses.
+Employees receive a yearly wellness stipend of $500.
+Managers conduct monthly one-on-one meetings.
+Engineering teams follow agile development with biweekly sprints.
+Code reviews are mandatory before merging pull requests.
+Production deployments require at least one approval.
+The company uses Jira for sprint planning.
+Slack is the primary communication tool.
+All employees receive a company laptop.
+New hires complete onboarding within 2 weeks.
+The engineering team uses GitHub for version control.
+Database backups run every 24 hours.
+Incident response follows an on-call rotation.
+Critical incidents require response within 15 minutes.
+All APIs must support authentication.
+Password rotation is required every 90 days.
+Multi-factor authentication is mandatory.
+The company uses AWS for cloud infrastructure.
+Logs are retained for 90 days.
+S3 is used for object storage.
+Redis is used for caching frequently accessed data.
+Kafka is used for event-driven communication.
+Microservices communicate using REST APIs.
+Internal dashboards are built using Grafana.
+Prometheus is used for metrics monitoring.
+Production alerts are routed through PagerDuty.
+Blue-green deployment is used for major releases.
+CI/CD pipelines run via GitHub Actions.
+Unit tests are required for new features.
+Minimum code coverage target is 80 percent.
+Feature flags are used for gradual rollouts.
+Security scans run during every deployment.
+Secrets are stored in AWS Secrets Manager.
+Engineers document architecture decisions in Confluence.
+Sprint retrospectives occur every 2 weeks.
+Daily standups last 15 minutes.
+Employees receive yearly learning budgets.
+Conference attendance may be reimbursed.
+Mentorship is available for junior engineers.
+Interns are assigned dedicated mentors.
+The company hosts quarterly hackathons.
+Innovation proposals are reviewed monthly.
+Customer support tickets use Zendesk.
+Bug severity is categorized into P0 through P4.
+P0 issues require immediate escalation.
+Customer-facing outages trigger incident war rooms.
+Load testing is required before major launches.
+Staging mirrors production environments.
+Feature branches are deleted after merge.
+Hotfixes require postmortem analysis.
+Postmortems must be blameless.
+The company values engineering ownership.
+System design reviews are required for major changes.
+Architecture review boards meet weekly.
+Data retention policy is 2 years.
+PII data must be encrypted at rest.
+PII data must be encrypted in transit.
+TLS is required for all external APIs.
+RBAC controls internal admin tools.
+Audit logs are immutable.
+Compliance reviews happen quarterly.
+Finance reports are generated monthly.
+Payroll is processed twice a month.
+Expense reimbursements are processed within 10 days.
+Travel expenses require manager approval.
+Office supplies may be ordered via procurement.
+Employees receive ergonomic equipment reimbursements.
+The company offers commuter benefits.
+401k matching is available up to 4 percent.
+Employee referral bonuses are available.
+Referral bonuses are paid after 90 days.
+Stock options are granted during hiring.
+Refresh grants are performance based.
+Promotions are reviewed annually.
+Career ladders are documented internally.
+Managers discuss growth plans quarterly.
+Cross-team collaboration is encouraged.
+New product proposals require PRDs.
+PRDs must include success metrics.
+A/B testing is used for product experiments.
+Experiment metrics are tracked in dashboards.
+Customer interviews guide roadmap decisions.
+Product roadmaps are reviewed quarterly.
+Legal approval is needed for public announcements.
+Marketing campaigns require analytics tracking.
+Design reviews happen before implementation.
+Figma is used for UI design.
+Accessibility reviews are mandatory.
+Support escalation paths are documented.
+All customer data requests are tracked.
+GDPR deletion requests are handled within 30 days.
+Disaster recovery drills occur twice a year.
+Recovery time objective is 2 hours.
+Recovery point objective is 15 minutes.
+Internal tools require SSO authentication.
+VPN access is required for admin systems.
+The company supports flexible working hours.
+Employees are expected to maintain work-life balance.
+
